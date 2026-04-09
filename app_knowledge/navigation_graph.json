@@ -1,0 +1,49 @@
+{
+  "nodes": [
+    "NewTabPage",
+    "AddressBarFocused",
+    "BingSearchPage",
+    "SettingsMoreMenu",
+    "SettingsPage",
+    "FavoritesPanel",
+    "DownloadsPanel",
+    "HistoryPanel"
+  ],
+  "edges": [
+    {
+      "from": "NewTabPage",
+      "element": "Address and search bar",
+      "to": "AddressBarFocused"
+    },
+    {
+      "from": "AddressBarFocused",
+      "element": "Address and search bar",
+      "to": "BingSearchPage"
+    },
+    {
+      "from": "BingSearchPage",
+      "element": "Settings and more",
+      "to": "SettingsMoreMenu"
+    },
+    {
+      "from": "SettingsMoreMenu",
+      "element": "Settings ⌘Comma ⌘Comma",
+      "to": "SettingsPage"
+    },
+    {
+      "from": "BingSearchPage",
+      "element": "Favorites",
+      "to": "FavoritesPanel"
+    },
+    {
+      "from": "BingSearchPage",
+      "element": "Downloads",
+      "to": "DownloadsPanel"
+    },
+    {
+      "from": "SettingsMoreMenu",
+      "element": "History ⌘Y ⌘Y",
+      "to": "HistoryPanel"
+    }
+  ]
+}

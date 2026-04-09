@@ -1,0 +1,27 @@
+[project]
+name = "behave-mac"
+version = "0.1.0"
+description = "AI-driven Mac app exploration and test automation using knowledge base"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp",
+    "janus",
+    "behave==1.2.6",
+    "psutil",
+    "pillow",
+    "appium-python-client>=2.0.0",
+    "anthropic>=0.22.0",
+    "applicationinsights",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "ruff>=0.1.0",
+    "reformat-gherkin>=3.0.0",
+    "pre-commit>=3.0.0",
+]
+
+[tool.ruff.format]
+quote-style = "single"
+indent-style = "space"
+line-ending = "auto"

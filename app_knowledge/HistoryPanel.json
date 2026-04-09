@@ -1,0 +1,4410 @@
+{
+  "page_name": "HistoryPanel",
+  "captured_at": "2026-04-09T15:22:56.456686",
+  "page_hash": "4e97bde99fae4701",
+  "reachable_from": [
+    "BingSearchPage",
+    "SettingsMoreMenu"
+  ],
+  "entry_action": "Pressed Cmd+Y shortcut",
+  "notes": "历史记录面板，有搜索框、All/Recently Closed/Tabs From Other Devices 标签页，以及按日期分组的历史条目",
+  "screenshot": "HistoryPanel.png",
+  "elements": [
+    {
+      "name": "Delete Browsing Data",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Delete Browsing Data",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Delete Browsing Data'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Delete Browsing Data']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Delete Browsing Data",
+      "position": {
+        "x": 1181,
+        "y": 71,
+        "width": 28,
+        "height": 28
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "More options",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "More options",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'More options'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='More options']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "More options",
+      "position": {
+        "x": 1213,
+        "y": 71,
+        "width": 28,
+        "height": 28
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Pin history",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Pin history",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Pin history'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Pin history']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Pin history",
+      "position": {
+        "x": 1245,
+        "y": 71,
+        "width": 28,
+        "height": 28
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Search history",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Search history",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeSearchField[`label == 'Search history'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeSearchField[@label='Search history']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeSearchField",
+      "is_interactive": true,
+      "role": "input",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": true,
+      "position": {
+        "x": 937,
+        "y": 109,
+        "width": 328,
+        "height": 32
+      },
+      "input_type": "search",
+      "verification_hint": "value"
+    },
+    {
+      "name": "All",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "All",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeTab[`label == 'All'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeTab[@label='All']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeTab",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 929,
+        "y": 151,
+        "width": 39,
+        "height": 32
+      },
+      "placeholder": "1"
+    },
+    {
+      "name": "Recently Closed",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Recently Closed",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeTab[`label == 'Recently Closed'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeTab[@label='Recently Closed']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeTab",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 967,
+        "y": 151,
+        "width": 118,
+        "height": 32
+      },
+      "placeholder": "0"
+    },
+    {
+      "name": "Tabs From Other Devices",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Tabs From Other Devices",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeTab[`label == 'Tabs From Other Devices'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeTab[@label='Tabs From Other Devices']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeTab",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1084,
+        "y": 151,
+        "width": 168,
+        "height": 32
+      },
+      "placeholder": "0"
+    },
+    {
+      "name": "Search - Microsoft Bing, 3:19 PM, https://www.bing.com/",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Search - Microsoft Bing, 3:19 PM, https://www.bing.com/",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeOutlineRow[`label == 'Search - Microsoft Bing, 3:19 PM, https://www.bing.com/'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeOutlineRow[@label='Search - Microsoft Bing, 3:19 PM, https://www.bing.com/']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeOutlineRow",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 925,
+        "y": 222,
+        "width": 352,
+        "height": 32
+      }
+    },
+    {
+      "name": "https://www.reddit.com/, 2:38 PM, https://www.reddit.com/",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "https://www.reddit.com/, 2:38 PM, https://www.reddit.com/",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeOutlineRow[`label == 'https://www.reddit.com/, 2:38 PM, https://www.reddit.com/'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeOutlineRow[@label='https://www.reddit.com/, 2:38 PM, https://www.reddit.com/']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeOutlineRow",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 925,
+        "y": 286,
+        "width": 352,
+        "height": 32
+      }
+    },
+    {
+      "name": "Google, 2:31 PM, https://www.google.com/",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Google, 2:31 PM, https://www.google.com/",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeOutlineRow[`label == 'Google, 2:31 PM, https://www.google.com/'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeOutlineRow[@label='Google, 2:31 PM, https://www.google.com/']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeOutlineRow",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 925,
+        "y": 318,
+        "width": 352,
+        "height": 32
+      }
+    },
+    {
+      "name": "Apple, 2:29 PM, https://www.apple.com/",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Apple, 2:29 PM, https://www.apple.com/",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeOutlineRow[`label == 'Apple, 2:29 PM, https://www.apple.com/'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeOutlineRow[@label='Apple, 2:29 PM, https://www.apple.com/']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeOutlineRow",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 925,
+        "y": 350,
+        "width": 352,
+        "height": 32
+      }
+    },
+    {
+      "name": "github - Search, 2:10 PM, https://www.bing.com/search?filters=ufn%3a%22GitHub%22+sid%3a%228528e02f-4774-a8d4-b753-b2f78720cba3%22&asbe=HS&qs=MB&pq=git&sk=CSYN1UAS8MT8CT2&sc=22-3&pglt=171&q=github&cvid=793150dbed4b4a63b4eff33b9f63c1e9&gs_lcrp=EgRlZGdlKgcIABAuGPkHMgcIABAuGPkHMgYIARBFGDsyBggCEC4YQDIGCAMQRRg5MgYIBBBFGDwyBggFEEUYPDIGCAYQRRg8MgYIBxBFGDwyBggIEEUYQTIICAkQ6QcY_FXSAQg2MDU0ajBqMagCBbACAQ&FORM=ANNAB1&PC=U531",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "github - Search, 2:10 PM, https://www.bing.com/search?filters=ufn%3a%22GitHub%22+sid%3a%228528e02f-4774-a8d4-b753-b2f78720cba3%22&asbe=HS&qs=MB&pq=git&sk=CSYN1UAS8MT8CT2&sc=22-3&pglt=171&q=github&cvid=793150dbed4b4a63b4eff33b9f63c1e9&gs_lcrp=EgRlZGdlKgcIABAuGPkHMgcIABAuGPkHMgYIARBFGDsyBggCEC4YQDIGCAMQRRg5MgYIBBBFGDwyBggFEEUYPDIGCAYQRRg8MgYIBxBFGDwyBggIEEUYQTIICAkQ6QcY_FXSAQg2MDU0ajBqMagCBbACAQ&FORM=ANNAB1&PC=U531",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeOutlineRow[`label == 'github - Search, 2:10 PM, https://www.bing.com/search?filters=ufn%3a%22GitHub%22+sid%3a%228528e02f-4774-a8d4-b753-b2f78720cba3%22&asbe=HS&qs=MB&pq=git&sk=CSYN1UAS8MT8CT2&sc=22-3&pglt=171&q=github&cvid=793150dbed4b4a63b4eff33b9f63c1e9&gs_lcrp=EgRlZGdlKgcIABAuGPkHMgcIABAuGPkHMgYIARBFGDsyBggCEC4YQDIGCAMQRRg5MgYIBBBFGDwyBggFEEUYPDIGCAYQRRg8MgYIBxBFGDwyBggIEEUYQTIICAkQ6QcY_FXSAQg2MDU0ajBqMagCBbACAQ&FORM=ANNAB1&PC=U531'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeOutlineRow[@label='github - Search, 2:10 PM, https://www.bing.com/search?filters=ufn%3a%22GitHub%22+sid%3a%228528e02f-4774-a8d4-b753-b2f78720cba3%22&asbe=HS&qs=MB&pq=git&sk=CSYN1UAS8MT8CT2&sc=22-3&pglt=171&q=github&cvid=793150dbed4b4a63b4eff33b9f63c1e9&gs_lcrp=EgRlZGdlKgcIABAuGPkHMgcIABAuGPkHMgYIARBFGDsyBggCEC4YQDIGCAMQRRg5MgYIBBBFGDwyBggFEEUYPDIGCAYQRRg8MgYIBxBFGDwyBggIEEUYQTIICAkQ6QcY_FXSAQg2MDU0ajBqMagCBbACAQ&FORM=ANNAB1&PC=U531']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeOutlineRow",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 925,
+        "y": 382,
+        "width": 352,
+        "height": 32
+      }
+    },
+    {
+      "name": "Newest Questions - Stack Overflow, 6:14 PM, https://stackoverflow.com/questions",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Newest Questions - Stack Overflow, 6:14 PM, https://stackoverflow.com/questions",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeOutlineRow[`label == 'Newest Questions - Stack Overflow, 6:14 PM, https://stackoverflow.com/questions'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeOutlineRow[@label='Newest Questions - Stack Overflow, 6:14 PM, https://stackoverflow.com/questions']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeOutlineRow",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 925,
+        "y": 446,
+        "width": 352,
+        "height": 32
+      }
+    },
+    {
+      "name": "Search - Wikipedia, 3:16 PM, https://en.wikipedia.org/wiki/Special:Search?search=&go=Go",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Search - Wikipedia, 3:16 PM, https://en.wikipedia.org/wiki/Special:Search?search=&go=Go",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeOutlineRow[`label == 'Search - Wikipedia, 3:16 PM, https://en.wikipedia.org/wiki/Special:Search?search=&go=Go'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeOutlineRow[@label='Search - Wikipedia, 3:16 PM, https://en.wikipedia.org/wiki/Special:Search?search=&go=Go']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeOutlineRow",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 925,
+        "y": 478,
+        "width": 352,
+        "height": 32
+      }
+    },
+    {
+      "name": "Wikipedia, 3:16 PM, https://www.wikipedia.org/",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Wikipedia, 3:16 PM, https://www.wikipedia.org/",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeOutlineRow[`label == 'Wikipedia, 3:16 PM, https://www.wikipedia.org/'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeOutlineRow[@label='Wikipedia, 3:16 PM, https://www.wikipedia.org/']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeOutlineRow",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 925,
+        "y": 510,
+        "width": 352,
+        "height": 32
+      }
+    },
+    {
+      "name": "GitHub, 3:14 PM, https://github.com/",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "GitHub, 3:14 PM, https://github.com/",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeOutlineRow[`label == 'GitHub, 3:14 PM, https://github.com/'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeOutlineRow[@label='GitHub, 3:14 PM, https://github.com/']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeOutlineRow",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 925,
+        "y": 542,
+        "width": 352,
+        "height": 32
+      }
+    },
+    {
+      "name": "MSN | Personalized News, Top Headlines, Live Updates and more, 4:16 PM, https://www.msn.com/?AR=1",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "MSN | Personalized News, Top Headlines, Live Updates and more, 4:16 PM, https://www.msn.com/?AR=1",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeOutlineRow[`label == 'MSN | Personalized News, Top Headlines, Live Updates and more, 4:16 PM, https://www.msn.com/?AR=1'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeOutlineRow[@label='MSN | Personalized News, Top Headlines, Live Updates and more, 4:16 PM, https://www.msn.com/?AR=1']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeOutlineRow",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 925,
+        "y": 606,
+        "width": 352,
+        "height": 32
+      }
+    },
+    {
+      "name": "Claude, 3:18 PM, https://claude.ai/login/popup-google-auth",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Claude, 3:18 PM, https://claude.ai/login/popup-google-auth",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeOutlineRow[`label == 'Claude, 3:18 PM, https://claude.ai/login/popup-google-auth'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeOutlineRow[@label='Claude, 3:18 PM, https://claude.ai/login/popup-google-auth']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeOutlineRow",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 925,
+        "y": 638,
+        "width": 352,
+        "height": 32
+      }
+    },
+    {
+      "name": "Welcome, 3:18 PM, https://accounts.google.com/v3/signin/challenge/pwd?TL=AIgtPP0ZTG00YLgKlWzlPrK5eu_9H-TIO2UBzRO-b1HIP37CG1S_S7sEEYlAfPRH&access_type=offline&app_domain=https%3A%2F%2Fclaude.ai&checkConnection&checkedDomains&cid=3&client_id=1062961139910-l2m55cb9h51u5cuc9c56eb3fevouidh9.apps.googleusercontent.com&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPQZtkWv9UZZLgPrzqEEU4Z_JqeUvwe9rTkmiaxpjsaC8YNIEMhCYygTST8pdkQRMClaxU5jCXvFKOylk4j87m7idT5xv",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Welcome, 3:18 PM, https://accounts.google.com/v3/signin/challenge/pwd?TL=AIgtPP0ZTG00YLgKlWzlPrK5eu_9H-TIO2UBzRO-b1HIP37CG1S_S7sEEYlAfPRH&access_type=offline&app_domain=https%3A%2F%2Fclaude.ai&checkConnection&checkedDomains&cid=3&client_id=1062961139910-l2m55cb9h51u5cuc9c56eb3fevouidh9.apps.googleusercontent.com&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPQZtkWv9UZZLgPrzqEEU4Z_JqeUvwe9rTkmiaxpjsaC8YNIEMhCYygTST8pdkQRMClaxU5jCXvFKOylk4j87m7idT5xv",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeOutlineRow[`label == 'Welcome, 3:18 PM, https://accounts.google.com/v3/signin/challenge/pwd?TL=AIgtPP0ZTG00YLgKlWzlPrK5eu_9H-TIO2UBzRO-b1HIP37CG1S_S7sEEYlAfPRH&access_type=offline&app_domain=https%3A%2F%2Fclaude.ai&checkConnection&checkedDomains&cid=3&client_id=1062961139910-l2m55cb9h51u5cuc9c56eb3fevouidh9.apps.googleusercontent.com&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPQZtkWv9UZZLgPrzqEEU4Z_JqeUvwe9rTkmiaxpjsaC8YNIEMhCYygTST8pdkQRMClaxU5jCXvFKOylk4j87m7idT5xv'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeOutlineRow[@label='Welcome, 3:18 PM, https://accounts.google.com/v3/signin/challenge/pwd?TL=AIgtPP0ZTG00YLgKlWzlPrK5eu_9H-TIO2UBzRO-b1HIP37CG1S_S7sEEYlAfPRH&access_type=offline&app_domain=https%3A%2F%2Fclaude.ai&checkConnection&checkedDomains&cid=3&client_id=1062961139910-l2m55cb9h51u5cuc9c56eb3fevouidh9.apps.googleusercontent.com&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPQZtkWv9UZZLgPrzqEEU4Z_JqeUvwe9rTkmiaxpjsaC8YNIEMhCYygTST8pdkQRMClaxU5jCXvFKOylk4j87m7idT5xv']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeOutlineRow",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 925,
+        "y": 670,
+        "width": 352,
+        "height": 32
+      }
+    },
+    {
+      "name": "Sign in - Google Accounts, 3:18 PM, https://accounts.google.com/v3/signin/identifier?opparams=%253Fenable_granular_consent%253Dtrue&dsh=S822988244%3A1775114310688635&access_type=offline&client_id=1062961139910-l2m55cb9h51u5cuc9c56eb3fevouidh9.apps.googleusercontent.com&gsiwebsdk=3&include_granted_scopes=true&o2v=2&prompt=consent&redirect_uri=https%3A%2F%2Fclaude.ai%2Flogin%2Fpopup-google-auth&response_type=code&scope=openid+profile+email&service=lso&state=desktop%3A540f3b6374022974dad3b48ce1d58a2590276f15f9",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Sign in - Google Accounts, 3:18 PM, https://accounts.google.com/v3/signin/identifier?opparams=%253Fenable_granular_consent%253Dtrue&dsh=S822988244%3A1775114310688635&access_type=offline&client_id=1062961139910-l2m55cb9h51u5cuc9c56eb3fevouidh9.apps.googleusercontent.com&gsiwebsdk=3&include_granted_scopes=true&o2v=2&prompt=consent&redirect_uri=https%3A%2F%2Fclaude.ai%2Flogin%2Fpopup-google-auth&response_type=code&scope=openid+profile+email&service=lso&state=desktop%3A540f3b6374022974dad3b48ce1d58a2590276f15f9",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeOutlineRow[`label == 'Sign in - Google Accounts, 3:18 PM, https://accounts.google.com/v3/signin/identifier?opparams=%253Fenable_granular_consent%253Dtrue&dsh=S822988244%3A1775114310688635&access_type=offline&client_id=1062961139910-l2m55cb9h51u5cuc9c56eb3fevouidh9.apps.googleusercontent.com&gsiwebsdk=3&include_granted_scopes=true&o2v=2&prompt=consent&redirect_uri=https%3A%2F%2Fclaude.ai%2Flogin%2Fpopup-google-auth&response_type=code&scope=openid+profile+email&service=lso&state=desktop%3A540f3b6374022974dad3b48ce1d58a2590276f15f9'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeOutlineRow[@label='Sign in - Google Accounts, 3:18 PM, https://accounts.google.com/v3/signin/identifier?opparams=%253Fenable_granular_consent%253Dtrue&dsh=S822988244%3A1775114310688635&access_type=offline&client_id=1062961139910-l2m55cb9h51u5cuc9c56eb3fevouidh9.apps.googleusercontent.com&gsiwebsdk=3&include_granted_scopes=true&o2v=2&prompt=consent&redirect_uri=https%3A%2F%2Fclaude.ai%2Flogin%2Fpopup-google-auth&response_type=code&scope=openid+profile+email&service=lso&state=desktop%3A540f3b6374022974dad3b48ce1d58a2590276f15f9']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeOutlineRow",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 925,
+        "y": 702,
+        "width": 352,
+        "height": 2
+      }
+    },
+    {
+      "name": "Workspaces",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Workspaces",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Workspaces'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Workspaces']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Workspaces",
+      "position": {
+        "x": 82,
+        "y": 29,
+        "width": 32,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "App bar",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "App bar",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeToolbar[`label == 'App bar'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeToolbar[@label='App bar']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeToolbar",
+      "is_interactive": true,
+      "role": "toolbar",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 114,
+        "y": 25,
+        "width": 1286,
+        "height": 40
+      }
+    },
+    {
+      "name": "Back",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Back",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Back'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Back']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Back",
+      "position": {
+        "x": 114,
+        "y": 29,
+        "width": 36,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Refresh",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Refresh",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Refresh'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Refresh']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Refresh",
+      "position": {
+        "x": 154,
+        "y": 29,
+        "width": 32,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "View site information",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "View site information",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypePopUpButton[`label == 'View site information'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypePopUpButton[@label='View site information']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypePopUpButton",
+      "is_interactive": true,
+      "role": "popup_button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 194,
+        "y": 33,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "Address and search bar",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Address and search bar",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeTextField[`label == 'Address and search bar'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeTextField[@label='Address and search bar']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeTextField",
+      "is_interactive": true,
+      "role": "input",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": true,
+      "position": {
+        "x": 218,
+        "y": 33,
+        "width": 789,
+        "height": 24
+      },
+      "input_type": "text",
+      "placeholder": "https://www.bing.com",
+      "verification_hint": "value"
+    },
+    {
+      "name": "Add this page to favorites (⌘D)",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Add this page to favorites (⌘D)",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Add this page to favorites (⌘D)'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Add this page to favorites (⌘D)']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Add this page to favorites (⌘D)",
+      "position": {
+        "x": 1011,
+        "y": 33,
+        "width": 24,
+        "height": 24
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Extensions",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Extensions",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypePopUpButton[`label == 'Extensions'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypePopUpButton[@label='Extensions']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypePopUpButton",
+      "is_interactive": true,
+      "role": "popup_button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1043,
+        "y": 29,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "name": "Favorites",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Favorites",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Favorites'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Favorites']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Favorites",
+      "position": {
+        "x": 1084,
+        "y": 29,
+        "width": 32,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "History",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "History",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'History'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='History']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "History",
+      "position": {
+        "x": 1120,
+        "y": 29,
+        "width": 32,
+        "height": 32
+      },
+      "placeholder": "1",
+      "verification_hint": "label"
+    },
+    {
+      "name": "Sign in, 用户配置 1 Profile",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Sign in, 用户配置 1 Profile",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Sign in, 用户配置 1 Profile'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Sign in, 用户配置 1 Profile']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Sign in, 用户配置 1 Profile",
+      "position": {
+        "x": 1156,
+        "y": 29,
+        "width": 125,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Settings and more",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Settings and more",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Settings and more'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Settings and more']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Settings and more",
+      "position": {
+        "x": 1285,
+        "y": 29,
+        "width": 32,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Chat",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Chat",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Chat'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Chat']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Chat",
+      "position": {
+        "x": 1321,
+        "y": 29,
+        "width": 75,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Learn more about third party cookies",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Learn more about third party cookies",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Learn more about third party cookies'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Learn more about third party cookies']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 844,
+        "y": 78,
+        "width": 212,
+        "height": 16
+      }
+    },
+    {
+      "name": "Microsoft Privacy Policy",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Microsoft Privacy Policy",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Microsoft Privacy Policy'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Microsoft Privacy Policy']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1075,
+        "y": 78,
+        "width": 138,
+        "height": 16
+      }
+    },
+    {
+      "name": "Microsoft Logo Image",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Microsoft Logo Image",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == 'Microsoft Logo Image'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='Microsoft Logo Image']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 261,
+        "y": 125,
+        "width": 179,
+        "height": 28
+      }
+    },
+    {
+      "name": "Copilot",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Copilot",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Copilot'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Copilot']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "header",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 499,
+        "y": 119,
+        "width": 64,
+        "height": 39
+      }
+    },
+    {
+      "name": "Images",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Images",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Images'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Images']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "header",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 598,
+        "y": 131,
+        "width": 43,
+        "height": 15
+      }
+    },
+    {
+      "name": "Videos",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Videos",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Videos'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Videos']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "header",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 677,
+        "y": 131,
+        "width": 38,
+        "height": 15
+      }
+    },
+    {
+      "name": "Maps",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Maps",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Maps'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Maps']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "header",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 750,
+        "y": 131,
+        "width": 31,
+        "height": 15
+      }
+    },
+    {
+      "name": "News",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "News",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'News'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='News']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "header",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 816,
+        "y": 131,
+        "width": 32,
+        "height": 15
+      }
+    },
+    {
+      "name": "More",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "More",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'More'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='More']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "header",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "More",
+      "position": {
+        "x": 883,
+        "y": 127,
+        "width": 20,
+        "height": 20
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "日本のBingへ",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "日本のBingへ",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '日本のBingへ'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='日本のBingへ']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 996,
+        "y": 119,
+        "width": 77,
+        "height": 39
+      }
+    },
+    {
+      "name": "Account Rewards and Preferences",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Account Rewards and Preferences",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Account Rewards and Preferences'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Account Rewards and Preferences']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1093,
+        "y": 117,
+        "width": 303,
+        "height": 44
+      }
+    },
+    {
+      "name": "Sign in Sign in",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Sign in Sign in",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Sign in Sign in'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Sign in Sign in']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1093,
+        "y": 119,
+        "width": 94,
+        "height": 39
+      }
+    },
+    {
+      "name": "Sign in",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Sign in",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Sign in'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Sign in']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1138,
+        "y": 122,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "name": "Microsoft Rewards",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Microsoft Rewards",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypePopUpButton[`label == 'Microsoft Rewards'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypePopUpButton[@label='Microsoft Rewards']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypePopUpButton",
+      "is_interactive": true,
+      "role": "popup_button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1187,
+        "y": 117,
+        "width": 75,
+        "height": 44
+      }
+    },
+    {
+      "name": "Mobile",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Mobile",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypePopUpButton[`label == 'Mobile'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypePopUpButton[@label='Mobile']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypePopUpButton",
+      "is_interactive": true,
+      "role": "popup_button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1274,
+        "y": 119,
+        "width": 70,
+        "height": 39
+      }
+    },
+    {
+      "name": "Settings and quick links",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Settings and quick links",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypePopUpButton[`label == 'Settings and quick links'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypePopUpButton[@label='Settings and quick links']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypePopUpButton",
+      "is_interactive": true,
+      "role": "popup_button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1360,
+        "y": 119,
+        "width": 20,
+        "height": 39
+      }
+    },
+    {
+      "name": "Enter your search here - Search suggestions will show as you type",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Enter your search here - Search suggestions will show as you type",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeTextView[`label == 'Enter your search here - Search suggestions will show as you type'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeTextView[@label='Enter your search here - Search suggestions will show as you type']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeTextView",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 383,
+        "y": 228,
+        "width": 843,
+        "height": 23
+      }
+    },
+    {
+      "name": "Open Copilot",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Open Copilot",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Open Copilot'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Open Copilot']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1321,
+        "y": 217,
+        "width": 44,
+        "height": 45
+      }
+    },
+    {
+      "name": "Image creator",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Image creator",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Image creator'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Image creator']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 335,
+        "y": 290,
+        "width": 146,
+        "height": 43
+      }
+    },
+    {
+      "name": "Video creator",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Video creator",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Video creator'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Video creator']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 500,
+        "y": 290,
+        "width": 141,
+        "height": 43
+      }
+    },
+    {
+      "name": "Text creator",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Text creator",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Text creator'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Text creator']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 660,
+        "y": 290,
+        "width": 132,
+        "height": 43
+      }
+    },
+    {
+      "name": "Bing homepage quiz スグド・イル・エイル滝はどこの国にある？",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Bing homepage quiz スグド・イル・エイル滝はどこの国にある？",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Bing homepage quiz スグド・イル・エイル滝はどこの国にある？'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Bing homepage quiz スグド・イル・エイル滝はどこの国にある？']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 941,
+        "y": 216,
+        "width": 60,
+        "height": 60
+      }
+    },
+    {
+      "name": "Answer: A, イングランド, 1 of 3",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Answer: A, イングランド, 1 of 3",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Answer: A, イングランド, 1 of 3'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Answer: A, イングランド, 1 of 3']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1000,
+        "y": 216,
+        "width": 1,
+        "height": 1
+      }
+    },
+    {
+      "name": "Answer: B, スコットランド, 2 of 3",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Answer: B, スコットランド, 2 of 3",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Answer: B, スコットランド, 2 of 3'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Answer: B, スコットランド, 2 of 3']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1000,
+        "y": 216,
+        "width": 1,
+        "height": 1
+      }
+    },
+    {
+      "name": "Answer: C, ウェールズ, 3 of 3",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Answer: C, ウェールズ, 3 of 3",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Answer: C, ウェールズ, 3 of 3'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Answer: C, ウェールズ, 3 of 3']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1000,
+        "y": 216,
+        "width": 1,
+        "height": 1
+      }
+    },
+    {
+      "name": "森の中に流れ落ちる滝",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "森の中に流れ落ちる滝",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '森の中に流れ落ちる滝'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='森の中に流れ落ちる滝']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1017,
+        "y": 479,
+        "width": 188,
+        "height": 40
+      }
+    },
+    {
+      "name": "Previous image",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Previous image",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Previous image'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Previous image']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Previous image",
+      "position": {
+        "x": 1209,
+        "y": 479,
+        "width": 40,
+        "height": 40
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Next image",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Next image",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Next image'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Next image']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Next image",
+      "position": {
+        "x": 1253,
+        "y": 479,
+        "width": 40,
+        "height": 40
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Trending on Bing",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Trending on Bing",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Trending on Bing'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Trending on Bing']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 371,
+        "y": 527,
+        "width": 924,
+        "height": 156
+      }
+    },
+    {
+      "name": "Toggle feed area position",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Toggle feed area position",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Toggle feed area position'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Toggle feed area position']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Toggle feed area position",
+      "position": {
+        "x": 371,
+        "y": 479,
+        "width": 40,
+        "height": 40
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Previous news",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Previous news",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Previous news'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Previous news']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Previous news",
+      "position": {
+        "x": 312,
+        "y": 585,
+        "width": 41,
+        "height": 40
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "More news",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "More news",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'More news'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='More news']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "More news",
+      "position": {
+        "x": 1313,
+        "y": 585,
+        "width": 40,
+        "height": 40
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "「いずれ、マネジャーもいらなくなる」もこみち、貫地谷、檀れい…事務所退社ラッシュと「AIの関係」 © FRIDAYデジタル Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "「いずれ、マネジャーもいらなくなる」もこみち、貫地谷、檀れい…事務所退社ラッシュと「AIの関係」 © FRIDAYデジタル Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '「いずれ、マネジャーもいらなくなる」もこみち、貫地谷、檀れい…事務所退社ラッシュと「AIの関係」 © FRIDAYデジタル Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='「いずれ、マネジャーもいらなくなる」もこみち、貫地谷、檀れい…事務所退社ラッシュと「AIの関係」 © FRIDAYデジタル Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 371,
+        "y": 527,
+        "width": 186,
+        "height": 136
+      }
+    },
+    {
+      "name": "© FRIDAYデジタル",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© FRIDAYデジタル",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© FRIDAYデジタル'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© FRIDAYデジタル']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 371,
+        "y": 575,
+        "width": 186,
+        "height": 88
+      }
+    },
+    {
+      "name": "Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 528,
+        "y": 634,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "黒沢年雄、金額足りずスタンプ拒否のパン店に「融通利かせないと」で大炎上 一夜明け「なんでこんなに影響力があるのかな」 © デイリースポーツ Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "黒沢年雄、金額足りずスタンプ拒否のパン店に「融通利かせないと」で大炎上 一夜明け「なんでこんなに影響力があるのかな」 © デイリースポーツ Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '黒沢年雄、金額足りずスタンプ拒否のパン店に「融通利かせないと」で大炎上 一夜明け「なんでこんなに影響力があるのかな」 © デイリースポーツ Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='黒沢年雄、金額足りずスタンプ拒否のパン店に「融通利かせないと」で大炎上 一夜明け「なんでこんなに影響力があるのかな」 © デイリースポーツ Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 565,
+        "y": 527,
+        "width": 186,
+        "height": 136
+      }
+    },
+    {
+      "name": "© デイリースポーツ",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© デイリースポーツ",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© デイリースポーツ'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© デイリースポーツ']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 565,
+        "y": 575,
+        "width": 186,
+        "height": 88
+      }
+    },
+    {
+      "name": "末期がん男性（61）が死亡、財産70億円全て相続した妻（33）に前妻の家族猛反発／中国・海南省 © 朝鮮日報 Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "末期がん男性（61）が死亡、財産70億円全て相続した妻（33）に前妻の家族猛反発／中国・海南省 © 朝鮮日報 Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '末期がん男性（61）が死亡、財産70億円全て相続した妻（33）に前妻の家族猛反発／中国・海南省 © 朝鮮日報 Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='末期がん男性（61）が死亡、財産70億円全て相続した妻（33）に前妻の家族猛反発／中国・海南省 © 朝鮮日報 Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 759,
+        "y": 527,
+        "width": 186,
+        "height": 136
+      }
+    },
+    {
+      "name": "© 朝鮮日報",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© 朝鮮日報",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© 朝鮮日報'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© 朝鮮日報']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 759,
+        "y": 575,
+        "width": 186,
+        "height": 88
+      }
+    },
+    {
+      "name": "ロハスが大谷翔平へ「Thank you Shohei」 試合後にSNS更新…敬意へ感謝の投稿 © Full-Count Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "ロハスが大谷翔平へ「Thank you Shohei」 試合後にSNS更新…敬意へ感謝の投稿 © Full-Count Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'ロハスが大谷翔平へ「Thank you Shohei」 試合後にSNS更新…敬意へ感謝の投稿 © Full-Count Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='ロハスが大谷翔平へ「Thank you Shohei」 試合後にSNS更新…敬意へ感謝の投稿 © Full-Count Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 953,
+        "y": 527,
+        "width": 186,
+        "height": 136
+      }
+    },
+    {
+      "name": "© Full-Count",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© Full-Count",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© Full-Count'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© Full-Count']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 953,
+        "y": 575,
+        "width": 186,
+        "height": 88
+      }
+    },
+    {
+      "name": "バンス米副大統領、ゼレンスキー氏発言を「言語道断」と非難 © Reuters Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "バンス米副大統領、ゼレンスキー氏発言を「言語道断」と非難 © Reuters Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'バンス米副大統領、ゼレンスキー氏発言を「言語道断」と非難 © Reuters Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='バンス米副大統領、ゼレンスキー氏発言を「言語道断」と非難 © Reuters Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1147,
+        "y": 527,
+        "width": 148,
+        "height": 136
+      }
+    },
+    {
+      "name": "© Reuters",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© Reuters",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© Reuters'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© Reuters']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1147,
+        "y": 575,
+        "width": 148,
+        "height": 88
+      }
+    },
+    {
+      "name": "村上宗隆のWソックス、非情な荒療治に「ショック」OBの嫌われ者解説者あきれる「ま、今季のワールドシリーズ制覇はないな」 © 中日スポーツ Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "村上宗隆のWソックス、非情な荒療治に「ショック」OBの嫌われ者解説者あきれる「ま、今季のワールドシリーズ制覇はないな」 © 中日スポーツ Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '村上宗隆のWソックス、非情な荒療治に「ショック」OBの嫌われ者解説者あきれる「ま、今季のワールドシリーズ制覇はないな」 © 中日スポーツ Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='村上宗隆のWソックス、非情な荒療治に「ショック」OBの嫌われ者解説者あきれる「ま、今季のワールドシリーズ制覇はないな」 © 中日スポーツ Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 527,
+        "width": 1,
+        "height": 136
+      }
+    },
+    {
+      "name": "© 中日スポーツ",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© 中日スポーツ",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© 中日スポーツ'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© 中日スポーツ']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 575,
+        "width": 1,
+        "height": 88
+      }
+    },
+    {
+      "name": "国生さゆりがおニャン子当時の収入明かす グループ内で格差! 「毛皮着始めた」メンバーを実名告白 © スポニチアネックス Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "国生さゆりがおニャン子当時の収入明かす グループ内で格差! 「毛皮着始めた」メンバーを実名告白 © スポニチアネックス Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '国生さゆりがおニャン子当時の収入明かす グループ内で格差! 「毛皮着始めた」メンバーを実名告白 © スポニチアネックス Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='国生さゆりがおニャン子当時の収入明かす グループ内で格差! 「毛皮着始めた」メンバーを実名告白 © スポニチアネックス Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 527,
+        "width": 1,
+        "height": 136
+      }
+    },
+    {
+      "name": "© スポニチアネックス",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© スポニチアネックス",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© スポニチアネックス'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© スポニチアネックス']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 575,
+        "width": 1,
+        "height": 88
+      }
+    },
+    {
+      "name": "柴犬におもちゃを取られてしまった1歳の女の子→大型犬に助けを求めて…まるで人のような正義感にあふれた行動が49万再生「ママみたい」 © わんちゃんホンポ Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "柴犬におもちゃを取られてしまった1歳の女の子→大型犬に助けを求めて…まるで人のような正義感にあふれた行動が49万再生「ママみたい」 © わんちゃんホンポ Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '柴犬におもちゃを取られてしまった1歳の女の子→大型犬に助けを求めて…まるで人のような正義感にあふれた行動が49万再生「ママみたい」 © わんちゃんホンポ Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='柴犬におもちゃを取られてしまった1歳の女の子→大型犬に助けを求めて…まるで人のような正義感にあふれた行動が49万再生「ママみたい」 © わんちゃんホンポ Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 527,
+        "width": 1,
+        "height": 136
+      }
+    },
+    {
+      "name": "© わんちゃんホンポ",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© わんちゃんホンポ",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© わんちゃんホンポ'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© わんちゃんホンポ']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 575,
+        "width": 1,
+        "height": 88
+      }
+    },
+    {
+      "name": "ルサール、中国向けアルミの一部を日本に振り向けへ イラン情勢受け © Reuters Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "ルサール、中国向けアルミの一部を日本に振り向けへ イラン情勢受け © Reuters Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'ルサール、中国向けアルミの一部を日本に振り向けへ イラン情勢受け © Reuters Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='ルサール、中国向けアルミの一部を日本に振り向けへ イラン情勢受け © Reuters Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 527,
+        "width": 1,
+        "height": 136
+      }
+    },
+    {
+      "name": "「えぇ…去年は車検に通ったのに…」フロントガラスの「ギラギラ加工」に落とし穴! “日差し対策”のつもりで「車検NG」に? うっかり貼る前に知りたい“透過率”のシビアな罠! © くるまのニュース Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "「えぇ…去年は車検に通ったのに…」フロントガラスの「ギラギラ加工」に落とし穴! “日差し対策”のつもりで「車検NG」に? うっかり貼る前に知りたい“透過率”のシビアな罠! © くるまのニュース Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '「えぇ…去年は車検に通ったのに…」フロントガラスの「ギラギラ加工」に落とし穴! “日差し対策”のつもりで「車検NG」に? うっかり貼る前に知りたい“透過率”のシビアな罠! © くるまのニュース Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='「えぇ…去年は車検に通ったのに…」フロントガラスの「ギラギラ加工」に落とし穴! “日差し対策”のつもりで「車検NG」に? うっかり貼る前に知りたい“透過率”のシビアな罠! © くるまのニュース Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 527,
+        "width": 1,
+        "height": 136
+      }
+    },
+    {
+      "name": "© くるまのニュース",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© くるまのニュース",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© くるまのニュース'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© くるまのニュース']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 575,
+        "width": 1,
+        "height": 88
+      }
+    },
+    {
+      "name": "「今すぐDFAにしろ!」ド軍27歳左腕が乱調...LAファン辛辣「明らかに調子が悪かった!ロバーツ監督の采配ミスだ」 © THE DIGEST Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "「今すぐDFAにしろ!」ド軍27歳左腕が乱調...LAファン辛辣「明らかに調子が悪かった!ロバーツ監督の采配ミスだ」 © THE DIGEST Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '「今すぐDFAにしろ!」ド軍27歳左腕が乱調...LAファン辛辣「明らかに調子が悪かった!ロバーツ監督の采配ミスだ」 © THE DIGEST Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='「今すぐDFAにしろ!」ド軍27歳左腕が乱調...LAファン辛辣「明らかに調子が悪かった!ロバーツ監督の采配ミスだ」 © THE DIGEST Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 527,
+        "width": 1,
+        "height": 136
+      }
+    },
+    {
+      "name": "© THE DIGEST",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© THE DIGEST",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© THE DIGEST'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© THE DIGEST']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 575,
+        "width": 1,
+        "height": 88
+      }
+    },
+    {
+      "name": "美しいビジュを保つ山田涼介の朝の習慣にスタジオ驚愕 「週に2回くらい」「日本の文化が…」 © sirabee Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "美しいビジュを保つ山田涼介の朝の習慣にスタジオ驚愕 「週に2回くらい」「日本の文化が…」 © sirabee Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '美しいビジュを保つ山田涼介の朝の習慣にスタジオ驚愕 「週に2回くらい」「日本の文化が…」 © sirabee Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='美しいビジュを保つ山田涼介の朝の習慣にスタジオ驚愕 「週に2回くらい」「日本の文化が…」 © sirabee Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 527,
+        "width": 1,
+        "height": 136
+      }
+    },
+    {
+      "name": "© sirabee",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© sirabee",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© sirabee'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© sirabee']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 575,
+        "width": 1,
+        "height": 88
+      }
+    },
+    {
+      "name": "酷評続き「イオンの低価格食品」本当にマズイのか © 東洋経済オンライン Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "酷評続き「イオンの低価格食品」本当にマズイのか © 東洋経済オンライン Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '酷評続き「イオンの低価格食品」本当にマズイのか © 東洋経済オンライン Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='酷評続き「イオンの低価格食品」本当にマズイのか © 東洋経済オンライン Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 527,
+        "width": 1,
+        "height": 136
+      }
+    },
+    {
+      "name": "© 東洋経済オンライン",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© 東洋経済オンライン",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© 東洋経済オンライン'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© 東洋経済オンライン']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 575,
+        "width": 1,
+        "height": 88
+      }
+    },
+    {
+      "name": "そりゃ部下が退職届を出すわけだ…社労士が“フキハラ”認定した、上司の「顔」と「しぐさ」 © ダイヤモンド・オンライン Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "そりゃ部下が退職届を出すわけだ…社労士が“フキハラ”認定した、上司の「顔」と「しぐさ」 © ダイヤモンド・オンライン Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'そりゃ部下が退職届を出すわけだ…社労士が“フキハラ”認定した、上司の「顔」と「しぐさ」 © ダイヤモンド・オンライン Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='そりゃ部下が退職届を出すわけだ…社労士が“フキハラ”認定した、上司の「顔」と「しぐさ」 © ダイヤモンド・オンライン Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 527,
+        "width": 1,
+        "height": 136
+      }
+    },
+    {
+      "name": "© ダイヤモンド・オンライン",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© ダイヤモンド・オンライン",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© ダイヤモンド・オンライン'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© ダイヤモンド・オンライン']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 575,
+        "width": 1,
+        "height": 88
+      }
+    },
+    {
+      "name": "「食べに、行きまーす!」マック新作のとんでもコラボCMにファン騒然「ギレン様なにしてんすか」 © マグミクス Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "「食べに、行きまーす!」マック新作のとんでもコラボCMにファン騒然「ギレン様なにしてんすか」 © マグミクス Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '「食べに、行きまーす!」マック新作のとんでもコラボCMにファン騒然「ギレン様なにしてんすか」 © マグミクス Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='「食べに、行きまーす!」マック新作のとんでもコラボCMにファン騒然「ギレン様なにしてんすか」 © マグミクス Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 527,
+        "width": 1,
+        "height": 136
+      }
+    },
+    {
+      "name": "© マグミクス",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© マグミクス",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© マグミクス'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© マグミクス']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 575,
+        "width": 1,
+        "height": 88
+      }
+    },
+    {
+      "name": "報道陣を見て天を仰いで…「テレビがつかない」で口論となって実の母親を殺した49歳息子の素顔 © FRIDAYデジタル Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "報道陣を見て天を仰いで…「テレビがつかない」で口論となって実の母親を殺した49歳息子の素顔 © FRIDAYデジタル Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '報道陣を見て天を仰いで…「テレビがつかない」で口論となって実の母親を殺した49歳息子の素顔 © FRIDAYデジタル Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='報道陣を見て天を仰いで…「テレビがつかない」で口論となって実の母親を殺した49歳息子の素顔 © FRIDAYデジタル Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 527,
+        "width": 1,
+        "height": 136
+      }
+    },
+    {
+      "name": "朝ドラ「風、薫る」4月10日第10回【見所】物語動く!直美（上坂樹里）と出会い仕事を探すりん（見上愛）に卯三郎（坂東彌十郎）がかける言葉 © イザ Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "朝ドラ「風、薫る」4月10日第10回【見所】物語動く!直美（上坂樹里）と出会い仕事を探すりん（見上愛）に卯三郎（坂東彌十郎）がかける言葉 © イザ Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '朝ドラ「風、薫る」4月10日第10回【見所】物語動く!直美（上坂樹里）と出会い仕事を探すりん（見上愛）に卯三郎（坂東彌十郎）がかける言葉 © イザ Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='朝ドラ「風、薫る」4月10日第10回【見所】物語動く!直美（上坂樹里）と出会い仕事を探すりん（見上愛）に卯三郎（坂東彌十郎）がかける言葉 © イザ Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 527,
+        "width": 1,
+        "height": 136
+      }
+    },
+    {
+      "name": "© イザ",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© イザ",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© イザ'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© イザ']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 575,
+        "width": 1,
+        "height": 88
+      }
+    },
+    {
+      "name": "豊予海峡のトンネル、事業費9300億円 大分県が「概算」示す © 朝日新聞 Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "豊予海峡のトンネル、事業費9300億円 大分県が「概算」示す © 朝日新聞 Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '豊予海峡のトンネル、事業費9300億円 大分県が「概算」示す © 朝日新聞 Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='豊予海峡のトンネル、事業費9300億円 大分県が「概算」示す © 朝日新聞 Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 527,
+        "width": 1,
+        "height": 136
+      }
+    },
+    {
+      "name": "© 朝日新聞",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© 朝日新聞",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© 朝日新聞'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© 朝日新聞']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 575,
+        "width": 1,
+        "height": 88
+      }
+    },
+    {
+      "name": "愛子さま 福島で奉迎者数百人が殺到! 移動中の車内で見せられた「お気遣いの神成長」 © 女性自身 Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "愛子さま 福島で奉迎者数百人が殺到! 移動中の車内で見せられた「お気遣いの神成長」 © 女性自身 Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '愛子さま 福島で奉迎者数百人が殺到! 移動中の車内で見せられた「お気遣いの神成長」 © 女性自身 Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='愛子さま 福島で奉迎者数百人が殺到! 移動中の車内で見せられた「お気遣いの神成長」 © 女性自身 Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 527,
+        "width": 1,
+        "height": 136
+      }
+    },
+    {
+      "name": "© 女性自身",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© 女性自身",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© 女性自身'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© 女性自身']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 575,
+        "width": 1,
+        "height": 88
+      }
+    },
+    {
+      "name": "「なぜラサールさんと大椿さんの前にマイク置いた?」「(福島)みずほさん逃げてる」「社民党がダメになる」…“実施本部”も立ち上がって参戦「僕は一つの机しか置いてません」定例会見もカオスに © ABEMA TIMES Read Article",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "「なぜラサールさんと大椿さんの前にマイク置いた?」「(福島)みずほさん逃げてる」「社民党がダメになる」…“実施本部”も立ち上がって参戦「僕は一つの机しか置いてません」定例会見もカオスに © ABEMA TIMES Read Article",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == '「なぜラサールさんと大椿さんの前にマイク置いた?」「(福島)みずほさん逃げてる」「社民党がダメになる」…“実施本部”も立ち上がって参戦「僕は一つの机しか置いてません」定例会見もカオスに © ABEMA TIMES Read Article'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='「なぜラサールさんと大椿さんの前にマイク置いた?」「(福島)みずほさん逃げてる」「社民党がダメになる」…“実施本部”も立ち上がって参戦「僕は一つの机しか置いてません」定例会見もカオスに © ABEMA TIMES Read Article']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 527,
+        "width": 1,
+        "height": 136
+      }
+    },
+    {
+      "name": "© ABEMA TIMES",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "© ABEMA TIMES",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '© ABEMA TIMES'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='© ABEMA TIMES']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1294,
+        "y": 575,
+        "width": 1,
+        "height": 88
+      }
+    },
+    {
+      "name": "Side bar",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Side bar",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeToolbar[`label == 'Side bar'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeToolbar[@label='Side bar']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeToolbar",
+      "is_interactive": true,
+      "role": "toolbar",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1396,
+        "y": 65,
+        "width": 44,
+        "height": 750
+      }
+    },
+    {
+      "name": "Search",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Search",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Search'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Search']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Search",
+      "position": {
+        "x": 1400,
+        "y": 69,
+        "width": 36,
+        "height": 36
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Tools",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Tools",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Tools'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Tools']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Tools",
+      "position": {
+        "x": 1400,
+        "y": 109,
+        "width": 36,
+        "height": 36
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "DeepL Translator",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "DeepL Translator",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'DeepL Translator'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='DeepL Translator']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "DeepL Translator",
+      "position": {
+        "x": 1400,
+        "y": 149,
+        "width": 36,
+        "height": 36
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Customize",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Customize",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Customize'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Customize']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Customize",
+      "position": {
+        "x": 1400,
+        "y": 214,
+        "width": 36,
+        "height": 36
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Settings",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Settings",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Settings'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Settings']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Settings",
+      "position": {
+        "x": 1400,
+        "y": 775,
+        "width": 36,
+        "height": 36
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Tab bar",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Tab bar",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeTabGroup[`label == 'Tab bar'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeTabGroup[@label='Tab bar']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeTabGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 0,
+        "y": 65,
+        "width": 248,
+        "height": 750
+      }
+    },
+    {
+      "name": "Search tabs",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Search tabs",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypePopUpButton[`label == 'Search tabs'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypePopUpButton[@label='Search tabs']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypePopUpButton",
+      "is_interactive": true,
+      "role": "popup_button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 4,
+        "y": 69,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "name": "Collapse pane",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Collapse pane",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Collapse pane'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Collapse pane']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Collapse pane",
+      "position": {
+        "x": 212,
+        "y": 69,
+        "width": 32,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Search - Microsoft Bing - Pinned",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Search - Microsoft Bing - Pinned",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeTab[`label == 'Search - Microsoft Bing - Pinned'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeTab[@label='Search - Microsoft Bing - Pinned']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeTab",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 4,
+        "y": 105,
+        "width": 32,
+        "height": 32
+      },
+      "placeholder": "0"
+    },
+    {
+      "name": "Search - Microsoft Bing",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Search - Microsoft Bing",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeTab[`label == 'Search - Microsoft Bing'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeTab[@label='Search - Microsoft Bing']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeTab",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 4,
+        "y": 146,
+        "width": 239,
+        "height": 32
+      },
+      "placeholder": "1"
+    },
+    {
+      "name": "Close tab",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Close tab",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Close tab'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Close tab']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Close tab",
+      "position": {
+        "x": 219,
+        "y": 154,
+        "width": 16,
+        "height": 16
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "New Tab",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "New Tab",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'New Tab'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='New Tab']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "New Tab",
+      "position": {
+        "x": 4,
+        "y": 187,
+        "width": 240,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Refresh $1",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Refresh $1",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Refresh $1'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Refresh $1']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Refresh $1",
+      "position": {
+        "x": 151,
+        "y": 30,
+        "width": 63,
+        "height": 30
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "New tab $1",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "New tab $1",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'New tab $1'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='New tab $1']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "New tab $1",
+      "position": {
+        "x": 631,
+        "y": 30,
+        "width": 63,
+        "height": 30
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Search or enter web address",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Search or enter web address",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Search or enter web address'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Search or enter web address']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Search or enter web address",
+      "position": {
+        "x": 702,
+        "y": 30,
+        "width": 63,
+        "height": 30
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Search - Microsoft Bing",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Search - Microsoft Bing",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeOther[`label == 'Search - Microsoft Bing'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeOther[@label='Search - Microsoft Bing']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeOther",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 304,
+        "y": 22,
+        "width": 45,
+        "height": 46
+      }
+    }
+  ]
+}

@@ -1,0 +1,3542 @@
+{
+  "page_name": "AddressBarFocused",
+  "captured_at": "2026-04-09T15:18:29.577118",
+  "page_hash": "574d6b6be32ad545",
+  "reachable_from": [
+    "NewTabPage"
+  ],
+  "entry_action": "Clicked address bar",
+  "notes": "地址栏聚焦状态，显示搜索建议和快捷导航选项",
+  "screenshot": "AddressBarFocused.png",
+  "elements": [
+    {
+      "name": "Suggestions",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Suggestions",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeOther[`label == 'Suggestions'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeOther[@label='Suggestions']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeOther",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 190,
+        "y": 66,
+        "width": 885,
+        "height": 240
+      }
+    },
+    {
+      "name": "Filter your search:",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Filter your search:",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Filter your search:'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Filter your search:']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 190,
+        "y": 318,
+        "width": 885,
+        "height": 32
+      }
+    },
+    {
+      "name": "Work",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Work",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeCheckBox[`label == 'Work'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeCheckBox[@label='Work']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeCheckBox",
+      "is_interactive": true,
+      "role": "checkbox",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 333,
+        "y": 322,
+        "width": 78,
+        "height": 24
+      },
+      "placeholder": "0"
+    },
+    {
+      "name": "History",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "History",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeCheckBox[`label == 'History'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeCheckBox[@label='History']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeCheckBox",
+      "is_interactive": true,
+      "role": "checkbox",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 415,
+        "y": 322,
+        "width": 89,
+        "height": 24
+      },
+      "placeholder": "0"
+    },
+    {
+      "name": "Favorites",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Favorites",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeCheckBox[`label == 'Favorites'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeCheckBox[@label='Favorites']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeCheckBox",
+      "is_interactive": true,
+      "role": "checkbox",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 508,
+        "y": 322,
+        "width": 100,
+        "height": 24
+      },
+      "placeholder": "0"
+    },
+    {
+      "name": "Tabs",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Tabs",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeCheckBox[`label == 'Tabs'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeCheckBox[@label='Tabs']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeCheckBox",
+      "is_interactive": true,
+      "role": "checkbox",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 612,
+        "y": 322,
+        "width": 75,
+        "height": 24
+      },
+      "placeholder": "0"
+    },
+    {
+      "name": "Search filters settings",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Search filters settings",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Search filters settings'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Search filters settings']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Search filters settings",
+      "position": {
+        "x": 1043,
+        "y": 322,
+        "width": 24,
+        "height": 24
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Workspaces",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Workspaces",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Workspaces'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Workspaces']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Workspaces",
+      "position": {
+        "x": 82,
+        "y": 29,
+        "width": 32,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "App bar",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "App bar",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeToolbar[`label == 'App bar'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeToolbar[@label='App bar']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeToolbar",
+      "is_interactive": true,
+      "role": "toolbar",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 114,
+        "y": 25,
+        "width": 1286,
+        "height": 40
+      }
+    },
+    {
+      "name": "Back",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Back",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Back'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Back']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Back",
+      "position": {
+        "x": 114,
+        "y": 29,
+        "width": 36,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Refresh",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Refresh",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Refresh'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Refresh']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Refresh",
+      "position": {
+        "x": 154,
+        "y": 29,
+        "width": 32,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Search icon",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Search icon",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == 'Search icon'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='Search icon']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 206,
+        "y": 33,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "Address and search bar",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Address and search bar",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeTextField[`label == 'Address and search bar'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeTextField[@label='Address and search bar']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeTextField",
+      "is_interactive": true,
+      "role": "input",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": "BingSearchPage",
+      "verifiable": true,
+      "position": {
+        "x": 238,
+        "y": 33,
+        "width": 821,
+        "height": 24
+      },
+      "input_type": "text",
+      "verification_hint": "value"
+    },
+    {
+      "name": "Extensions",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Extensions",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypePopUpButton[`label == 'Extensions'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypePopUpButton[@label='Extensions']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypePopUpButton",
+      "is_interactive": true,
+      "role": "popup_button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1079,
+        "y": 29,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "name": "Favorites",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Favorites",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Favorites'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Favorites']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Favorites",
+      "position": {
+        "x": 1120,
+        "y": 29,
+        "width": 32,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Sign in, 用户配置 1 Profile",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Sign in, 用户配置 1 Profile",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Sign in, 用户配置 1 Profile'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Sign in, 用户配置 1 Profile']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Sign in, 用户配置 1 Profile",
+      "position": {
+        "x": 1156,
+        "y": 29,
+        "width": 125,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Settings and more",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Settings and more",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Settings and more'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Settings and more']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Settings and more",
+      "position": {
+        "x": 1285,
+        "y": 29,
+        "width": 32,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Chat",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Chat",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Chat'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Chat']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Chat",
+      "position": {
+        "x": 1321,
+        "y": 29,
+        "width": 75,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Favorites bar",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Favorites bar",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeToolbar[`label == 'Favorites bar'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeToolbar[@label='Favorites bar']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeToolbar",
+      "is_interactive": true,
+      "role": "toolbar",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 248,
+        "y": 65,
+        "width": 1148,
+        "height": 32
+      }
+    },
+    {
+      "name": "Saved Tab Groups",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Saved Tab Groups",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeToolbar[`label == 'Saved Tab Groups'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeToolbar[@label='Saved Tab Groups']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeToolbar",
+      "is_interactive": true,
+      "role": "toolbar",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 254,
+        "y": 67,
+        "width": 32,
+        "height": 28
+      }
+    },
+    {
+      "name": "Tab groups",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Tab groups",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Tab groups'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Tab groups']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Tab groups",
+      "position": {
+        "x": 254,
+        "y": 67,
+        "width": 28,
+        "height": 28
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Separator",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Separator",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeSplitter[`label == 'Separator'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeSplitter[@label='Separator']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeSplitter",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 286,
+        "y": 73,
+        "width": 10,
+        "height": 16
+      }
+    },
+    {
+      "name": "Teams and Areas",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Teams and Areas",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Teams and Areas'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Teams and Areas']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 296,
+        "y": 67,
+        "width": 137,
+        "height": 28
+      }
+    },
+    {
+      "name": "Microsoft Phone Authentication-Home",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Microsoft Phone Authentication-Home",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Microsoft Phone Authentication-Home'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Microsoft Phone Authentication-Home']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 437,
+        "y": 67,
+        "width": 150,
+        "height": 28
+      }
+    },
+    {
+      "name": "Microsoft Office Home",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Microsoft Office Home",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Microsoft Office Home'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Microsoft Office Home']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 591,
+        "y": 67,
+        "width": 150,
+        "height": 28
+      }
+    },
+    {
+      "name": "邮件 - Yue Xiong - Outlook",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "邮件 - Yue Xiong - Outlook",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == '邮件 - Yue Xiong - Outlook'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='邮件 - Yue Xiong - Outlook']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 745,
+        "y": 67,
+        "width": 150,
+        "height": 28
+      }
+    },
+    {
+      "name": "DeepL翻译：全世界最准确的翻译",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "DeepL翻译：全世界最准确的翻译",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'DeepL翻译：全世界最准确的翻译'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='DeepL翻译：全世界最准确的翻译']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 899,
+        "y": 67,
+        "width": 150,
+        "height": 28
+      }
+    },
+    {
+      "name": "HRweb - Home",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "HRweb - Home",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'HRweb - Home'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='HRweb - Home']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1053,
+        "y": 67,
+        "width": 126,
+        "height": 28
+      }
+    },
+    {
+      "name": "Menu containing hidden favorites",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Menu containing hidden favorites",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypePopUpButton[`label == 'Menu containing hidden favorites'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypePopUpButton[@label='Menu containing hidden favorites']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypePopUpButton",
+      "is_interactive": true,
+      "role": "popup_button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1219,
+        "y": 69,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "Other Favorites",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Other Favorites",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypePopUpButton[`label == 'Other Favorites'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypePopUpButton[@label='Other Favorites']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypePopUpButton",
+      "is_interactive": true,
+      "role": "popup_button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1261,
+        "y": 67,
+        "width": 127,
+        "height": 28
+      }
+    },
+    {
+      "name": "Search",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Search",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Search'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Search']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 531,
+        "y": 212,
+        "width": 44,
+        "height": 58
+      }
+    },
+    {
+      "name": "Search",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Search",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Search'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Search']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Search",
+      "position": {
+        "x": 531,
+        "y": 212,
+        "width": 44,
+        "height": 58
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Enter your search term",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Enter your search term",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeSearchField[`label == 'Enter your search term'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeSearchField[@label='Enter your search term']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeSearchField",
+      "is_interactive": true,
+      "role": "input",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": true,
+      "position": {
+        "x": 575,
+        "y": 219,
+        "width": 500,
+        "height": 44
+      },
+      "input_type": "search",
+      "verification_hint": "value"
+    },
+    {
+      "name": "Open Copilot",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Open Copilot",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Open Copilot'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Open Copilot']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1075,
+        "y": 225,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "name": "Open Copilot",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Open Copilot",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Open Copilot'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Open Copilot']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Open Copilot",
+      "position": {
+        "x": 1075,
+        "y": 225,
+        "width": 32,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Open Copilot",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Open Copilot",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == 'Open Copilot'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='Open Copilot']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1077,
+        "y": 227,
+        "width": 28,
+        "height": 28
+      }
+    },
+    {
+      "name": "Menu",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Menu",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Menu'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Menu']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Menu",
+      "position": {
+        "x": 281,
+        "y": 119,
+        "width": 32,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Page settings",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Page settings",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Page settings'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Page settings']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1332,
+        "y": 119,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "name": "Page settings",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Page settings",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Page settings'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Page settings']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Page settings",
+      "position": {
+        "x": 1331,
+        "y": 119,
+        "width": 34,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Wikipedia",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Wikipedia",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Wikipedia'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Wikipedia']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 438,
+        "y": 305,
+        "width": 50,
+        "height": 50
+      }
+    },
+    {
+      "name": "Wikipedia",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Wikipedia",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Wikipedia'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Wikipedia']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 451,
+        "y": 318,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "/",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "/",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '/'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='/']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 451,
+        "y": 318,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "Microsoft 365",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Microsoft 365",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Microsoft 365'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Microsoft 365']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 528,
+        "y": 305,
+        "width": 50,
+        "height": 50
+      }
+    },
+    {
+      "name": "Microsoft 365",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Microsoft 365",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Microsoft 365'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Microsoft 365']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 541,
+        "y": 318,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "To get missing image descriptions, open the context menu.",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "To get missing image descriptions, open the context menu.",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == 'To get missing image descriptions, open the context menu.'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='To get missing image descriptions, open the context menu.']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 541,
+        "y": 318,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "Quickbooks",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Quickbooks",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Quickbooks'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Quickbooks']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 618,
+        "y": 305,
+        "width": 50,
+        "height": 50
+      }
+    },
+    {
+      "name": "Quickbooks",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Quickbooks",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Quickbooks'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Quickbooks']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 631,
+        "y": 318,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "/BB1lFz6G.img",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "/BB1lFz6G.img",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '/BB1lFz6G.img'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='/BB1lFz6G.img']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 631,
+        "y": 318,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "Ad",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Ad",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Ad'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Ad']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 673,
+        "y": 360,
+        "width": 11,
+        "height": 18
+      }
+    },
+    {
+      "name": "MSN",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "MSN",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'MSN'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='MSN']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 708,
+        "y": 305,
+        "width": 50,
+        "height": 50
+      }
+    },
+    {
+      "name": "MSN",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "MSN",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'MSN'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='MSN']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 721,
+        "y": 318,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "/AA1tU84U.img",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "/AA1tU84U.img",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '/AA1tU84U.img'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='/AA1tU84U.img']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 721,
+        "y": 318,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "Outlook",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Outlook",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Outlook'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Outlook']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 798,
+        "y": 305,
+        "width": 50,
+        "height": 50
+      }
+    },
+    {
+      "name": "Outlook",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Outlook",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Outlook'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Outlook']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 811,
+        "y": 318,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "/AA1vaSFL.img",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "/AA1vaSFL.img",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '/AA1vaSFL.img'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='/AA1vaSFL.img']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 811,
+        "y": 318,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "Facebook",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Facebook",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Facebook'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Facebook']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 888,
+        "y": 305,
+        "width": 50,
+        "height": 50
+      }
+    },
+    {
+      "name": "Facebook",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Facebook",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Facebook'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Facebook']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 901,
+        "y": 318,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "/AAdi7Rz.img",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "/AAdi7Rz.img",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '/AAdi7Rz.img'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='/AAdi7Rz.img']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 901,
+        "y": 318,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "YouTube",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "YouTube",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'YouTube'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='YouTube']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 978,
+        "y": 305,
+        "width": 50,
+        "height": 50
+      }
+    },
+    {
+      "name": "YouTube",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "YouTube",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'YouTube'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='YouTube']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 991,
+        "y": 318,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "/AA1vaJY7.img",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "/AA1vaJY7.img",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '/AA1vaJY7.img'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='/AA1vaJY7.img']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 991,
+        "y": 318,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "Netflix",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Netflix",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Netflix'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Netflix']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1068,
+        "y": 305,
+        "width": 50,
+        "height": 50
+      }
+    },
+    {
+      "name": "Netflix",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Netflix",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Netflix'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Netflix']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1081,
+        "y": 318,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "/AAcHSdq.img",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "/AAcHSdq.img",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == '/AAcHSdq.img'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='/AAcHSdq.img']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1081,
+        "y": 318,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "Add a site",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Add a site",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Add a site'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Add a site']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1171,
+        "y": 318,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "Add a site",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Add a site",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Add a site'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Add a site']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1140,
+        "y": 360,
+        "width": 85,
+        "height": 16
+      }
+    },
+    {
+      "name": "TechRadar Pro",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "TechRadar Pro",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == 'TechRadar Pro'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='TechRadar Pro']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 336,
+        "y": 731,
+        "width": 16,
+        "height": 17
+      }
+    },
+    {
+      "name": "Previous",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Previous",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Previous'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Previous']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Previous",
+      "position": {
+        "x": 316,
+        "y": 651,
+        "width": 36,
+        "height": 36
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Next",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Next",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Next'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Next']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Next",
+      "position": {
+        "x": 940,
+        "y": 651,
+        "width": 36,
+        "height": 36
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Image Credit: Pixabay",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Image Credit: Pixabay",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == 'Image Credit: Pixabay'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='Image Credit: Pixabay']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 304,
+        "y": 488,
+        "width": 684,
+        "height": 323
+      }
+    },
+    {
+      "name": "I like this",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "I like this",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeCheckBox[`label == 'I like this'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeCheckBox[@label='I like this']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeCheckBox",
+      "is_interactive": true,
+      "role": "checkbox",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 889,
+        "y": 511,
+        "width": 36,
+        "height": 36
+      }
+    },
+    {
+      "name": "Shinjuku-Ku, Tokyo, Japan",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Shinjuku-Ku, Tokyo, Japan",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Shinjuku-Ku, Tokyo, Japan'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Shinjuku-Ku, Tokyo, Japan']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1041,
+        "y": 521,
+        "width": 268,
+        "height": 26
+      }
+    },
+    {
+      "name": "64° Cloudy",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "64° Cloudy",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == '64° Cloudy'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='64° Cloudy']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1250,
+        "y": 521,
+        "width": 59,
+        "height": 26
+      }
+    },
+    {
+      "name": "64°",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "64°",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == '64°'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='64°']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1250,
+        "y": 521,
+        "width": 27,
+        "height": 26
+      }
+    },
+    {
+      "name": "Cloudy",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Cloudy",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == 'Cloudy'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='Cloudy']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1285,
+        "y": 522,
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "A Gale advisory is in effect for your area until 9 AM tomorrow.",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "A Gale advisory is in effect for your area until 9 AM tomorrow.",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'A Gale advisory is in effect for your area until 9 AM tomorrow.'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='A Gale advisory is in effect for your area until 9 AM tomorrow.']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1041,
+        "y": 561,
+        "width": 268,
+        "height": 78
+      }
+    },
+    {
+      "name": "Gale - Advisory",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Gale - Advisory",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeImage[`label == 'Gale - Advisory'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeImage[@label='Gale - Advisory']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeImage",
+      "is_interactive": true,
+      "role": "image",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1269,
+        "y": 580,
+        "width": 40,
+        "height": 40
+      }
+    },
+    {
+      "name": "Larger map",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Larger map",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeLink[`label == 'Larger map'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeLink[@label='Larger map']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeLink",
+      "is_interactive": true,
+      "role": "link",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1021,
+        "y": 647,
+        "width": 308,
+        "height": 164
+      }
+    },
+    {
+      "name": "See more",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "See more",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'See more'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='See more']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "See more",
+      "position": {
+        "x": 1281,
+        "y": 513,
+        "width": 36,
+        "height": 36
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Help and Feedback",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Help and Feedback",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeGroup[`label == 'Help and Feedback'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeGroup[@label='Help and Feedback']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1299,
+        "y": 739,
+        "width": 60,
+        "height": 40
+      }
+    },
+    {
+      "name": "Help and Feedback",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Help and Feedback",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Help and Feedback'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Help and Feedback']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Help and Feedback",
+      "position": {
+        "x": 1299,
+        "y": 739,
+        "width": 60,
+        "height": 40
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Side bar",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Side bar",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeToolbar[`label == 'Side bar'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeToolbar[@label='Side bar']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeToolbar",
+      "is_interactive": true,
+      "role": "toolbar",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 1396,
+        "y": 65,
+        "width": 44,
+        "height": 750
+      }
+    },
+    {
+      "name": "Tools",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Tools",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Tools'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Tools']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Tools",
+      "position": {
+        "x": 1400,
+        "y": 109,
+        "width": 36,
+        "height": 36
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "DeepL Translator",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "DeepL Translator",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'DeepL Translator'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='DeepL Translator']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "DeepL Translator",
+      "position": {
+        "x": 1400,
+        "y": 149,
+        "width": 36,
+        "height": 36
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Customize",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Customize",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Customize'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Customize']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Customize",
+      "position": {
+        "x": 1400,
+        "y": 214,
+        "width": 36,
+        "height": 36
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Settings",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Settings",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Settings'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Settings']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "toolbar",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Settings",
+      "position": {
+        "x": 1400,
+        "y": 775,
+        "width": 36,
+        "height": 36
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Tab bar",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Tab bar",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeTabGroup[`label == 'Tab bar'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeTabGroup[@label='Tab bar']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeTabGroup",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 0,
+        "y": 65,
+        "width": 248,
+        "height": 750
+      }
+    },
+    {
+      "name": "Search tabs",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Search tabs",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypePopUpButton[`label == 'Search tabs'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypePopUpButton[@label='Search tabs']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypePopUpButton",
+      "is_interactive": true,
+      "role": "popup_button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 4,
+        "y": 69,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "name": "Collapse pane",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Collapse pane",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Collapse pane'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Collapse pane']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Collapse pane",
+      "position": {
+        "x": 212,
+        "y": 69,
+        "width": 32,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Search - Microsoft Bing - Pinned",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Search - Microsoft Bing - Pinned",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeTab[`label == 'Search - Microsoft Bing - Pinned'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeTab[@label='Search - Microsoft Bing - Pinned']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeTab",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 4,
+        "y": 105,
+        "width": 32,
+        "height": 32
+      },
+      "placeholder": "0"
+    },
+    {
+      "name": "New Tab",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "New Tab",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeTab[`label == 'New Tab'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeTab[@label='New Tab']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeTab",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 4,
+        "y": 146,
+        "width": 239,
+        "height": 32
+      },
+      "placeholder": "1"
+    },
+    {
+      "name": "Close tab",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Close tab",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Close tab'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Close tab']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Close tab",
+      "position": {
+        "x": 219,
+        "y": 154,
+        "width": 16,
+        "height": 16
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "New Tab",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "New Tab",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'New Tab'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='New Tab']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "New Tab",
+      "position": {
+        "x": 4,
+        "y": 187,
+        "width": 240,
+        "height": 32
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Refresh $1",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Refresh $1",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Refresh $1'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Refresh $1']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Refresh $1",
+      "position": {
+        "x": 151,
+        "y": 30,
+        "width": 63,
+        "height": 30
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "New tab $1",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "New tab $1",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'New tab $1'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='New tab $1']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "New tab $1",
+      "position": {
+        "x": 631,
+        "y": 30,
+        "width": 63,
+        "height": 30
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "Search or enter web address",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "Search or enter web address",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeButton[`label == 'Search or enter web address'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeButton[@label='Search or enter web address']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeButton",
+      "is_interactive": true,
+      "role": "button",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": "Search or enter web address",
+      "position": {
+        "x": 702,
+        "y": 30,
+        "width": 63,
+        "height": 30
+      },
+      "verification_hint": "label"
+    },
+    {
+      "name": "New Tab",
+      "locators": [
+        {
+          "strategy": "AppiumBy.ACCESSIBILITY_ID",
+          "value": "New Tab",
+          "priority": 1,
+          "confidence": "high"
+        },
+        {
+          "strategy": "AppiumBy.IOS_CLASS_CHAIN",
+          "value": "**/XCUIElementTypeOther[`label == 'New Tab'`]",
+          "priority": 2,
+          "confidence": "medium"
+        },
+        {
+          "strategy": "AppiumBy.XPATH",
+          "value": "//XCUIElementTypeOther[@label='New Tab']",
+          "priority": 3,
+          "confidence": "medium"
+        }
+      ],
+      "element_type": "XCUIElementTypeOther",
+      "is_interactive": true,
+      "role": "element",
+      "screen_region": "content",
+      "group": "",
+      "navigates_to": null,
+      "verifiable": false,
+      "position": {
+        "x": 304,
+        "y": 22,
+        "width": 45,
+        "height": 46
+      }
+    }
+  ]
+}
